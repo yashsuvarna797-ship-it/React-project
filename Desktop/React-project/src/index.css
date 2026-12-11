@@ -1,10 +1,15 @@
 * {
     box-sizing: border-box;
-  }
+}
   
-  body{
+body{
     margin:0;
     font-family:'Inter', sans-serif;
+    background-color:#282D35;
+    background-image:url("assets/react-logo-half.png");
+    background-repeat:no-repeat;
+    background-size:400px;
+    background-position:1516px 150px;
 }
 
 header{
@@ -32,4 +37,28 @@ nav span{
   font-size:1.8rem;
   color:#61DAFB;
   font-weight:700;
+}
+
+main{
+  padding:60px 30px;
+}
+
+main h1{
+  margin:0;
+  color:white;
+  font-size:3.5rem;
+}
+
+main ul{
+  color:white;
+  font-size:1.2rem;
+  margin-top:46px;
+}
+main ul li{
+  padding-block:10px;
+}
+
+main ul li::marker{
+  color:#61DAFB;
+  font-size:1.5;
 }
