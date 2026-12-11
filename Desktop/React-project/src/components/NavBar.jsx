@@ -1,6 +1,11 @@
 
 export default function NavBar(){
     return (
-        <h1>NavBar goes here.</h1>
+        <header>
+            <nav>
+                <img src="src/assets/react.svg" className="logo" alt="react-logo"></img>
+                <span>ReactFacts</span>
+            </nav>
+        </header>
     )
 }
