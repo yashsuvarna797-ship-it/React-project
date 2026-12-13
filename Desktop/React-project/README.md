@@ -1,16 +1,72 @@
-# React + Vite
+# React Learning
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A repository documenting my journey of learning **React.js**. This project contains small experiments, exercises, and practice applications built while understanding React fundamentals.
 
-Currently, two official plugins are available:
+## 🎯 Learning Goals
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Understand React fundamentals and component-based architecture.
+- Learn JSX and how components work.
+- Understand props and state.
+- Work with event handling.
+- Learn React Hooks, especially `useState` and `useEffect`.
+- Understand conditional rendering and list rendering.
+- Learn how to handle forms.
+- Fetch data from APIs.
+- Understand React Router and navigation.
+- Learn how to structure React applications.
 
-## React Compiler
+## 🛠️ Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Git & GitHub
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. Navigate into the project directory:
+
+   ```bash
+   cd <project-directory>
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## 📚 Progress
+
+This repository will be updated as I learn new React concepts and build projects to practice them.
+
+## 📌 Purpose
+
+The main purpose of this repository is to build a strong foundation in React through hands-on practice, experimentation, and consistent learning.
+
+---
+
+*Learning by building, one component at a time.*
