@@ -1,0 +1,26 @@
+body{
+  margin:0;
+  padding:0
+}
+
+header{
+  background-color:coral;
+  height:100px;
+  width:100vw;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.nav-bar{
+  display:flex;
+  align-items:center;
+}
+
+.nav-bar img{
+  width:40px;
+}
+.nav-bar span{
+  font-family:Inter;
+  font-size:1.5rem;
+  color:white;
+}
