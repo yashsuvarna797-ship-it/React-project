@@ -4,7 +4,7 @@ export default function Header(){
     <header>
 
     <nav className="nav-bar">
-      <img src="src/assets/globe.png">
+      <img src="src/assets/globe.png" alt="globe-icon">
       </img>
       <span>
 

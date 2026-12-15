@@ -4,7 +4,7 @@ body{
 }
 
 header{
-  background-color:coral;
+  background-color:#F55A5A;
   height:100px;
   width:100vw;
   display:flex;
@@ -23,4 +23,33 @@ header{
   font-family:Inter;
   font-size:1.5rem;
   color:white;
+}
+
+.entry-main{
+  height:168px;
+  width:600px;
+  display:flex;
+  align-items:center;
+  justify-content:center;  
+  padding:20px;
+}
+
+.entry{
+  font-family:Inter;
+  height:70vh;
+  width:100vw;
+  display:flex;
+  justify-content:center;
+}
+
+.data{
+  width:500px;
+  height:168px;
+  padding:20px;
+}
+
+.country-details{
+  display:flex;
+  /* justify-content:space-between; */
+  gap:10px;
 }
