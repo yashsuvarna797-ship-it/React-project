@@ -1,0 +1,21 @@
+[project]
+name = "rest-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Yash", email = "yashsuvarna797@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "djangorestframework>=3.18.3",
+    "httpie>=3.2.4",
+    "pygments>=2.21.0",
+]
+
+[project.scripts]
+rest-learning = "rest_learning:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
